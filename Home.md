@@ -8,7 +8,7 @@ Welcome to the common nobleans-playground wiki!
 * [[Homework-assignment]]
 
 ## Homework assignment progress
-Use X if you know what you're doing, use ✓ if you don't know what you're doing, use + if your name is Lars.
+Use X if you don't know what you're doing, use ✓ if you know what you're doing, use + if your name is Lars.
 
 |                | Ubuntu 20.04 Install | Ros2 install | WeBots Install | Webots tutorials | Ros tutorials | Turtlebot3 <br>(Webots and ROS2) | Selfmade box with wheels <br>(simple bot) in Webots with Ros2 <br>and WASD control | Finished |
 |----------------|----------------------|--------------|----------------|------------------|---------------|----------------------------------|------------------------------------------------------------------------------------|----------|
