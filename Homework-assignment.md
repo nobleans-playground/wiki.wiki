@@ -1,3 +1,6 @@
+Homework assignment for next meeting (10-05-2021)
+Please update the Table on the [main wiki page](https://github.com/nobleans-playground/wiki/wiki/)
+
 1. Ubuntu 20.04 install → https://github.com/nobleans-playground/wiki/wiki 
 2. Ros2 install → https://docs.ros.org/en/foxy/Installation/Linux-Install-Debians.html
 3. WeBots install → https://cyberbotics.com/doc/guide/installation-procedure#installation-on-linux 
