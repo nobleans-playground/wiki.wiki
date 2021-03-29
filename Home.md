@@ -30,4 +30,27 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 | Bram Fenijn    |                      |              |                |                  |               |                                  |                                                                                    |          |
 | yanick-douven  |                      |              |                |                  |               |                                  |                                                                                    |          |
 
+
+
+| Github Naam    | Real life naam       | Robot        |
+|----------------|----------------------|--------------|
+| AJCCblomberg   |                      |              |
+| CafeNoir64     |                      |              |
+| Cesar Lopez    |                      |              | 
+| Franky941      |                      |              |
+| Harmanus       |                      |              |
+| Hein Wessels   |                      |              |
+| LarsJanssenTUe |                      |              | 
+| Lichor8        |                      |              |
+| mathijsio      |                      |              |
+| matthijsfh     | Matthijs Hajer       | TwobitsRos2  |
+| MCFurry        |                      |              |
+| Nobleaantje    |                      |              |
+| rodebr         |                      |              | 
+| Tim Clephas    |                      |              | 
+| UberDoefus     |                      |              | 
+| Bram Fenijn    |                      |              | 
+| yanick-douven  |                      |              | 
+
+
 Find more in this page:  [[pagina 2]]
