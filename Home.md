@@ -32,7 +32,7 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 
 
 
-| Github Naam    | Real life naam       | Robot        |
+| Github user    | Real life name       | Robot        |
 |----------------|----------------------|--------------|
 | AJCCblomberg   |                      |              |
 | CafeNoir64     |                      |              |
