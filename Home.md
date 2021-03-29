@@ -43,7 +43,7 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 | LarsJanssenTUe |                      |              | 
 | Lichor8        |                      |              |
 | mathijsio      |                      |              |
-| matthijsfh     | Matthijs Hajer       | TwobitsRos2  |
+| matthijsfh     | Matthijs             | TwobitsRos2  |
 | MCFurry        |                      |              |
 | Nobleaantje    |                      |              |
 | rodebr         |                      |              | 
