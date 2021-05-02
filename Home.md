@@ -13,7 +13,7 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 |                | Ubuntu 20.04 Install | Ros2 install | WeBots Install | Webots tutorials | Ros tutorials | Turtlebot3 <br>(Webots and ROS2) | Selfmade box with wheels <br>(simple bot) in Webots with Ros2 <br>and WASD control | Finished |
 |----------------|----------------------|--------------|----------------|------------------|---------------|----------------------------------|------------------------------------------------------------------------------------|----------|
 | AJCCblomberg   |                      |              |                |                  |               |                                  |                                                                                    |          |
-| CafeNoir64     |  ✓                   |  ✓          |                |                  |               |                                  |                                                                                    |          |
+| CafeNoir64     |  ✓                   |  ✓          |  ✓             |                  |               |                                  |                                                                                    |          |
 | Cesar Lopez    |                      |              |                |                  |               |                                  |                                                                                    |          |
 | Franky941      |                      |              |                |                  |               |                                  |                                                                                    |          |
 | Harmanus       |                      |              |                |                  |               |                                  |                                                                                    |          |
@@ -35,7 +35,7 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 | Github user    | Real life name       | Robot        |
 |----------------|----------------------|--------------|
 | AJCCblomberg   |                      |              |
-| CafeNoir64     |                      |              |
+| CafeNoir64     | Lars Huijben         | Lolbot       |
 | Cesar Lopez    |                      |              | 
 | Franky941      |                      |              |
 | Harmanus       |                      |              |
