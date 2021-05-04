@@ -45,7 +45,7 @@ Use X if you don't know what you're doing, use ✓ if you know what you're doing
 | mathijsio      |                      |              |
 | matthijsfh     | Matthijs             | TwobitsRos2  |
 | MCFurry        |                      |              |
-| Nobleaantje    |                      |              |
+| Nobleaantje    | Jerrel               |              |
 | rodebr         |                      |              | 
 | Tim Clephas    |                      |              | 
 | UberDoefus     |                      |              | 
