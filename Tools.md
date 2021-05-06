@@ -9,3 +9,6 @@ Although, please try to use the command line as much as possible since you'll le
 
 ## Editors
 * [VS code](https://code.visualstudio.com/)
+
+## 3D design programs 
+* [fusion 360 (Only for personal use)](https://www.autodesk.com/products/fusion-360/personal)
