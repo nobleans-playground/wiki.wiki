@@ -41,7 +41,7 @@ Use any sign to indicate a finished homework assignment.
 | Harmanus       |                      |              |
 | Hein Wessels   |                      |              |
 | LarsJanssenTUe |                      |              | 
-| Lichor8        |                      |              |
+| Lichor8        | Rik van der Struijk  | GLaDOS       |
 | mathijsio      |                      |              |
 | matthijsfh     | Matthijs             | TwobitsRos2  |
 | MCFurry        |                      |              |
