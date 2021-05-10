@@ -47,7 +47,7 @@ Use any sign to indicate a finished homework assignment.
 | MCFurry        |                      |              |
 | Nobleaantje    | Jerrel               |              |
 | rodebr         |                      |              | 
-| Tim Clephas    |                      |              | 
+| Timple         | Tim Clephas          | No, human    | 
 | UberDoefus     |                      |              | 
 | Bram Fenijn    |                      |              | 
 | yanick-douven  |                      |              | 
