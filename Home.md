@@ -45,7 +45,7 @@ Use any sign to indicate a finished homework assignment.
 | mathijsio      |                      |              |
 | matthijsfh     | Matthijs             | TwobitsRos2  |
 | MCFurry        |                      |              |
-| Nobleaantje    | Jerrel               |              |
+| Nobleaantje    | Jerrel               | JoBot        |
 | rodebr         |                      |              | 
 | Timple         | Tim Clephas          | No, human    | 
 | UberDoefus     |                      |              | 
