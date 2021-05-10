@@ -10,7 +10,7 @@ Welcome to the common nobleans-playground wiki!
 ## Homework assignment progress
 Use any sign to indicate a finished homework assignment.
 
-|                | Ubuntu 20.04 Install | Ros2 install | WeBots Install | Webots tutorials | Ros tutorials | Turtlebot3 <br>(Webots and ROS2) | Selfmade box with wheels <br>(simple bot) in Webots with Ros2 <br>and WASD control | Finished |
+|                | Ubuntu 20.04 Install | Ros2 install | WeBots Install | Webots tutorials | Ros2 tutorials | Turtlebot3 <br>(Webots and ROS2) | Selfmade box with wheels <br>(simple bot) in Webots with Ros2 <br>and WASD control | Finished |
 |----------------|----------------------|--------------|----------------|------------------|---------------|----------------------------------|------------------------------------------------------------------------------------|----------|
 | AJCCblomberg   |                      |              |                |                  |               |                                  |                                                                                    |          |
 | CafeNoir64     |  ✓                   |  ✓          |  ✓             |                  |               |                                  |                                                                                    |          |
