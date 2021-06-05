@@ -26,7 +26,7 @@ Use any sign to indicate a finished homework assignment.
 | Nobleaantje    | ✓                    | ✓            | ✓              | ~                | ~             |                                  |                                                                                    |          |
 | rodebr         |                      |              |                |                  |               |                                  |                                                                                    |          |
 | Tim Clephas    | ✓                    | ✓            |                |                  | ✓             |                                  |                                                                                    |          |
-| UberDoefus     |                      |              |                |                  |               |                                  |                                                                                    |          |
+| UberDoefus     | ✓                    | ✓            | ✓              | ✓               |               |                                  |                                                                                    |          |
 | Bram Fenijn    |                      |              |                |                  |               |                                  |                                                                                    |          |
 | yanick-douven  |                      |              |                |                  |               |                                  |                                                                                    |          |
 
