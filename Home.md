@@ -48,7 +48,7 @@ Use any sign to indicate a finished homework assignment.
 | Nobleaantje    | Jerrel               | JoBot        |
 | rodebr         |                      |              | 
 | Timple         | Tim Clephas          | No, human    | 
-| UberDoefus     |                      |              | 
+| UberDoefus     | Jeroen van Dooren    | Robotis Mini | 
 | Bram Fenijn    |                      |              | 
 | yanick-douven  |                      |              | 
 
