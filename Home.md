@@ -44,7 +44,7 @@ Use any sign to indicate a finished homework assignment.
 | Lichor8        | Rik van der Struijk  | GLaDOS       |
 | mathijsio      |                      |              |
 | matthijsfh     | Matthijs             | TwobitsRos2  |
-| MCFurry        |                      |              |
+| MCFurry        | Ferry                | FurBot       |
 | Nobleaantje    | Jerrel               | JoBot        |
 | rodebr         |                      |              | 
 | Timple         | Tim Clephas          | No, human    | 
