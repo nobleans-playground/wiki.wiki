@@ -28,7 +28,8 @@ Use any sign to indicate a finished homework assignment.
 | Tim Clephas    | ✓                    | ✓            |                |                  | ✓             |                                  |                                                                                    |          |
 | UberDoefus     | ✓                    | ✓            | ✓              | ✓               |               |                                  |                                                                                    |          |
 | Bram Fenijn    |                      |              |                |                  |               |                                  |                                                                                    |          |
-| yanick-douven  |                      |              |                |                  |               |                                  |                                                                                    |          |
+| yanick-douven  |                      |              |                |                  |               |                                  |                                                                                      |          |
+| JosjaG         | ✓                    | ✓            | ✓              | ✓                | ✓             |                                  |                                                                                  |          |
 
 
 
@@ -51,6 +52,7 @@ Use any sign to indicate a finished homework assignment.
 | UberDoefus     | Jeroen van Dooren    | Robotis Mini | 
 | Bram Fenijn    |                      |              | 
 | yanick-douven  |                      |              | 
+| JosjaG         | Josja                | BlobBot      | 
 
 
 Find more in this page:  [[pagina 2]]
